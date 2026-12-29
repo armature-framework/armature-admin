@@ -5,8 +5,8 @@ edition = "2024"
 rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
-repository = "https://github.com/quinnjr/armature-admin"
-homepage = "https://quinnjr.github.io/armature"
+repository = "https://github.com/armature-framework/armature-admin"
+homepage = "https://armature-framework.github.io/armature"
 description = "Auto-generated CRUD admin dashboard for Armature framework"
 keywords = ["admin", "dashboard", "crud", "ui", "generator"]
 categories = ["web-programming", "gui"]
@@ -25,7 +25,7 @@ uuid = { version = "1.26", features = ["v4", "serde"] }
 # Date/datetime cell formatting (`AdminConfig::format_date{,time}`).
 time = { version = "0.3.47", features = ["formatting", "parsing", "macros"] }
 dashmap = "6.2"
-parking_lot = "0.12"
+parking_lot = "0.13"
 bytes = "1.12"
 
 [features]
